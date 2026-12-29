@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Waitlist · Threads by Neetu</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/admin.css">
+</head>
+<body class="admin-body">
+  <main class="admin-shell">
+    <p class="eyebrow">Threads by Neetu</p>
+    <h1>Waitlist</h1>
+    <p class="admin-lead">Signups from the launch page. This page is private.</p>
+
+    <section id="setup" hidden>
+      <p>The waitlist password has not been set yet. Add a secret named <code>WAITLIST_ADMIN_PASSWORD</code> in the app’s Secrets. After that, return here and sign in.</p>
+    </section>
+
+    <form id="login-form" class="waitlist-form" hidden>
+      <div class="field">
+        <label for="password">Password</label>
+        <input id="password" name="password" type="password" autocomplete="current-password" required>
+      </div>
+      <button class="button" type="submit">View signups</button>
+      <p class="form-status" id="login-status" role="status"></p>
+    </form>
+
+    <section id="list" hidden>
+      <div class="admin-toolbar">
+        <p id="count"></p>
+        <div class="admin-actions">
+          <a class="button" id="csv" href="/api/admin/signups.csv">Download CSV</a>
+          <button class="text-button" id="logout" type="button">Sign out</button>
+        </div>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Email</th>
+              <th>Name</th>
+              <th>Joined</th>
+            </tr>
+          </thead>
+          <tbody id="rows"></tbody>
+        </table>
+      </div>
+      <p id="empty" hidden>No signups yet.</p>
+    </section>
+  </main>
+  <script src="/admin.js" defer></script>
+</body>
+</html>

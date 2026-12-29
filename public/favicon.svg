@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Threads by Neetu">
+  <rect width="64" height="64" rx="14" fill="#f4efe6"/>
+  <path d="M18 42c8-18 20-18 28 0" fill="none" stroke="#8c4a32" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M20 34c7-12 17-12 24 0" fill="none" stroke="#b08d57" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M22 26c6-8 14-8 20 0" fill="none" stroke="#1e2a4a" stroke-width="2.2" stroke-linecap="round"/>
+</svg>
